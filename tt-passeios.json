@@ -1,6 +1,6 @@
 {
-  "versao": "0.10.2",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.10.2.zip",
-  "notas": "- Versão de teste da atualização automática (mesmo conteúdo da 0.10.1).",
-  "data": "2026-12-15T21:41:53Z"
+  "versao": "0.10.3",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.10.3.zip",
+  "notas": "- Mapa volta a aparecer com Embarque \"Busca na hospedagem\": a página mostra o quadro da busca e, se o ponto estiver marcado, o mapa \"Onde fica\" logo abaixo (antes o quadro tomava o lugar do mapa).\n- Edição do passeio: ajuda de \"Onde fica\" avisa que o mapa só aparece com o ponto marcado.",
+  "data": "2026-12-15T21:49:01Z"
 }
