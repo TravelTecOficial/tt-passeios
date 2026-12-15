@@ -1,6 +1,6 @@
 {
-  "versao": "0.11.1",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.11.1.zip",
-  "notas": "- Nova opção Passeios › Configuração › Aparência › \"Cor própria\": escolha a cor (seletor ou código, ex.: #FF7A00) e ela pinta botões, títulos e ícones. Para sites cuja cor não está nas cores globais do Elementor (na Rede Turística o \"accent\" do Elementor é verde).",
-  "data": "2026-12-15T22:00:45Z"
+  "versao": "0.11.2",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.11.2.zip",
+  "notas": "- \"Cor própria\" vira \"Cor do plugin\" (primeiro cartão da Aparência) e também pinta o formulário de reserva (título, passos, preço, botão) e o selo \"Busca na hospedagem\". Cor sugerida no seletor: laranja #E98300.",
+  "data": "2026-12-15T22:04:29Z"
 }
