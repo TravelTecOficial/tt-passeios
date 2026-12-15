@@ -1,6 +1,6 @@
 {
-  "versao": "0.11.0",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.11.0.zip",
-  "notas": "Ajustes visuais da página do passeio.\n\n- Blocos de informação (Duração, Tipo, Local, Embarque...) em no máximo 3 por linha (2 no celular): textos longos não ficam mais espremidos.\n- Títulos, ícones, preço e topo da lista seguem a cor dos botões (a cor de destaque do site), não mais a cor primária. Nova opção em Passeios › Configuração › Aparência › \"Cor dos títulos e ícones\" (padrão: Mesma dos botões).\n- Novo campo \"O que não inclui\" na edição do passeio (Listas, uma linha por item). A página mostra 3 colunas: O que inclui, O que não inclui (com ×) e O que levar; no celular ficam uma embaixo da outra.",
-  "data": "2026-12-15T21:54:50Z"
+  "versao": "0.11.1",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.11.1.zip",
+  "notas": "- Nova opção Passeios › Configuração › Aparência › \"Cor própria\": escolha a cor (seletor ou código, ex.: #FF7A00) e ela pinta botões, títulos e ícones. Para sites cuja cor não está nas cores globais do Elementor (na Rede Turística o \"accent\" do Elementor é verde).",
+  "data": "2026-12-15T22:00:45Z"
 }
