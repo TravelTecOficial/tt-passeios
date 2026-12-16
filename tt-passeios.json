@@ -1,6 +1,6 @@
 {
-  "versao": "0.13.6",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.13.6.zip",
-  "notas": "- Chave do Google: ao colar, tira espaços, quebras de linha e aspas. Se o texto não for uma chave, o aviso diz quantos caracteres vieram (a chave tem 39 e começa com AIza).\n- \"Falta a chave do Google\" agora diz o motivo: campo vazio neste site, ou o que está gravado não é uma chave (sem mostrar a chave).",
-  "data": "2026-12-16T13:27:08Z"
+  "versao": "0.13.7",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.13.7.zip",
+  "notas": "- Avaliações do Google em carrossel: 3 por vez (2 em tela média, 1 no celular), setas, arrastar e avanço automático a cada 5 s que para com o mouse em cima.",
+  "data": "2026-12-16T13:29:56Z"
 }
