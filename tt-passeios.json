@@ -1,6 +1,6 @@
 {
-  "versao": "0.13.8",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.13.8.zip",
-  "notas": "- Capa do passeio: etiqueta \"Oferecido por [logo] Nome\" acima do título (fornecedor ou, sem ele, a agência).",
-  "data": "2026-12-16T13:31:38Z"
+  "versao": "0.13.9",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.13.9.zip",
+  "notas": "- Capa: \"Oferecido por\" pequeno e o logotipo embaixo, sem a pílula escura. Sem logotipo, o nome.",
+  "data": "2026-12-16T13:35:11Z"
 }
