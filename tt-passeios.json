@@ -1,6 +1,6 @@
 {
-  "versao": "0.12.2",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.12.2.zip",
-  "notas": "- Avaliações do Google por fornecedor: cada fornecedor tem o seu \"Perfil no Google\" (Passeios › Fornecedores › Editar, com busca). A página do passeio mostra as avaliações do fornecedor dele; passeio \"Sem fornecedor\" mostra as da própria agência (perfil em Configuração › Google, que continua o mesmo).\n- Fornecedores: a própria agência aparece como primeira linha da lista, e há uma coluna \"Google\" com a nota de cada um.\n- Saiu a aba \"Avaliações do Google\" da tela do passeio (11 abas).\n- Cópia das avaliações gravada por perfil, atualizada uma vez por dia; a página continua sem chamar o Google.",
-  "data": "2026-12-16T10:41:12Z"
+  "versao": "0.13.0",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.13.0.zip",
+  "notas": "- \"Passeio operado por <fornecedor>\" no fim da página do passeio: box com logotipo, texto sobre a empresa, site, redes sociais (Instagram, Facebook, YouTube, TikTok) e as avaliações do Google do perfil do fornecedor (nota, total e até 5 comentários, o máximo que o Google entrega).\n- Cadastro do fornecedor: novo cartão \"Na página do passeio\" (logotipo pela biblioteca de mídia, Sobre a empresa, site e redes; aceita @perfil no Instagram e TikTok).\n- Passeio sem fornecedor: igual a antes (seção \"Avaliações no Google\" da agência).",
+  "data": "2026-12-16T12:01:25Z"
 }
