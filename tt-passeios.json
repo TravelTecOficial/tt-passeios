@@ -1,6 +1,6 @@
 {
-  "versao": "0.14.0",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.14.0.zip",
-  "notas": "- Preços e horários: o passeio passa a ter só **Opções e roteiros**. A 1ª opção tem a mesma estrutura das demais (nome, preço por adulto ou unidade, preço por criança, pessoas por unidade) e cada opção tem o seu **roteiro**: duração ou distância, apresentação e paradas (uma por linha).\n- Cartão \"Como cobra e horários\" fica com o que vale para todas as opções (cobrança, unidade, horários; locação por horas sem mudança).\n- Página do passeio: seção \"Roteiro\" (uma opção) ou \"Opções e roteiros\" (duas ou mais, com preço de cada). No pedido, o cliente escolhe a opção só quando há duas ou mais.\n- Passeios antigos: o preço atual aparece como opção 1 na tela; opções antigas ganham preço de criança proporcional. Nada muda no site até salvar.",
-  "data": "2026-12-16T13:50:03Z"
+  "versao": "0.14.1",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.14.1.zip",
+  "notas": "- Perfil no Google do fornecedor: mostra só o perfil já escolhido dele (marcado \"atual\") e \"Nenhum\". Resultados de busca aparecem só logo depois de buscar, são só daquele cadastro e somem ao salvar. Antes, a última busca de um fornecedor aparecia nos outros.",
+  "data": "2026-12-16T13:51:31Z"
 }
