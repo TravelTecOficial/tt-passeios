@@ -1,6 +1,6 @@
 {
-  "versao": "0.13.1",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.13.1.zip",
-  "notas": "- A própria agência tem o mesmo cadastro dos fornecedores: em Passeios › Fornecedores, \"Editar\" na linha da agência abre logotipo, Sobre a empresa, site, redes e Perfil no Google (o mesmo de Configuração › Google).\n- Passeio \"Sem fornecedor\" mostra o box \"Passeio operado por <agência>\" com esses dados, igual aos outros fornecedores.",
-  "data": "2026-12-16T12:06:52Z"
+  "versao": "0.13.2",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.13.2.zip",
+  "notas": "- Card da lista de passeios: linha discreta \"Operado por [logo] Nome\", acima dos botões (fornecedor do passeio ou, sem fornecedor, a agência). Sem logotipo, só o nome.",
+  "data": "2026-12-16T12:15:54Z"
 }
