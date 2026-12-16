@@ -1,6 +1,6 @@
 {
-  "versao": "0.13.3",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.13.3.zip",
-  "notas": "- Busca do Perfil no Google (fornecedor, agência e Configuração): além do nome, aceita o link do perfil no Google Maps (inclusive o curto maps.app.goo.gl, procurando perto do ponto do mapa) e o Place ID (ChIJ...).\n- Quando não acha, o aviso diz o que foi buscado e como resolver (nome com a cidade ou o link do Maps). Erros do Google (chave, API desligada, faturamento) aparecem com a causa.",
-  "data": "2026-12-16T12:46:45Z"
+  "versao": "0.13.4",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.13.4.zip",
+  "notas": "- Busca do Perfil no Google (fornecedor e agência): o resultado ou o erro aparece dentro do próprio cartão \"Perfil no Google\", e a página volta direto nele (antes o aviso ficava no topo e parecia que a página só recarregava). O primeiro perfil achado já vem marcado: é só conferir e Salvar.",
+  "data": "2026-12-16T12:54:23Z"
 }
