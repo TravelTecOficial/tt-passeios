@@ -1,6 +1,6 @@
 {
-  "versao": "0.11.3",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.11.3.zip",
-  "notas": "- Cor do plugin: escolher a cor no quadrado já liga a chave \"Escolher a cor\" (antes, mudar só a cor e salvar não gravava nada).",
-  "data": "2026-12-16T09:45:22Z"
+  "versao": "0.12.0",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.12.0.zip",
+  "notas": "- Nova tela do passeio, numa página só e em tela cheia (sem o editor de blocos, sem a barra lateral e sem \"Caixas de metadados\"): nome, subtítulo, texto de apresentação, imagem de destaque (enviar ou escolher na biblioteca), categorias e ordem no topo; os demais campos em cartões logo abaixo. \"Editar\" e \"Adicionar passeio\" abrem essa tela. Os dados gravados são os mesmos de antes.\n- Saiu o campo \"Juntar em outro passeio / Mandar para outro endereço\" e o redirecionamento ligado a ele. Se algum passeio usava, ele volta para a lista: coloque em Rascunho ou na lixeira.",
+  "data": "2026-12-16T10:03:14Z"
 }
