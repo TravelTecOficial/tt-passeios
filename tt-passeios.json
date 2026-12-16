@@ -1,6 +1,6 @@
 {
-  "versao": "0.13.4",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.13.4.zip",
-  "notas": "- Busca do Perfil no Google (fornecedor e agência): o resultado ou o erro aparece dentro do próprio cartão \"Perfil no Google\", e a página volta direto nele (antes o aviso ficava no topo e parecia que a página só recarregava). O primeiro perfil achado já vem marcado: é só conferir e Salvar.",
-  "data": "2026-12-16T12:54:23Z"
+  "versao": "0.13.5",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.13.5.zip",
+  "notas": "- Busca do Perfil no Google sem chave: o aviso explica onde colar a chave e tem o link direto para Configuração › Google.",
+  "data": "2026-12-16T13:21:32Z"
 }
