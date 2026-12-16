@@ -1,6 +1,6 @@
 {
-  "versao": "0.13.0",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.13.0.zip",
-  "notas": "- \"Passeio operado por <fornecedor>\" no fim da página do passeio: box com logotipo, texto sobre a empresa, site, redes sociais (Instagram, Facebook, YouTube, TikTok) e as avaliações do Google do perfil do fornecedor (nota, total e até 5 comentários, o máximo que o Google entrega).\n- Cadastro do fornecedor: novo cartão \"Na página do passeio\" (logotipo pela biblioteca de mídia, Sobre a empresa, site e redes; aceita @perfil no Instagram e TikTok).\n- Passeio sem fornecedor: igual a antes (seção \"Avaliações no Google\" da agência).",
-  "data": "2026-12-16T12:01:25Z"
+  "versao": "0.13.1",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.13.1.zip",
+  "notas": "- A própria agência tem o mesmo cadastro dos fornecedores: em Passeios › Fornecedores, \"Editar\" na linha da agência abre logotipo, Sobre a empresa, site, redes e Perfil no Google (o mesmo de Configuração › Google).\n- Passeio \"Sem fornecedor\" mostra o box \"Passeio operado por <agência>\" com esses dados, igual aos outros fornecedores.",
+  "data": "2026-12-16T12:06:52Z"
 }
