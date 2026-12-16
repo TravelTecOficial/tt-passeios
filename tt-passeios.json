@@ -1,6 +1,6 @@
 {
-  "versao": "0.13.5",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.13.5.zip",
-  "notas": "- Busca do Perfil no Google sem chave: o aviso explica onde colar a chave e tem o link direto para Configuração › Google.",
-  "data": "2026-12-16T13:21:32Z"
+  "versao": "0.13.6",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.13.6.zip",
+  "notas": "- Chave do Google: ao colar, tira espaços, quebras de linha e aspas. Se o texto não for uma chave, o aviso diz quantos caracteres vieram (a chave tem 39 e começa com AIza).\n- \"Falta a chave do Google\" agora diz o motivo: campo vazio neste site, ou o que está gravado não é uma chave (sem mostrar a chave).",
+  "data": "2026-12-16T13:27:08Z"
 }
