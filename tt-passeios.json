@@ -1,6 +1,6 @@
 {
-  "versao": "0.14.1",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.14.1.zip",
-  "notas": "- Perfil no Google do fornecedor: mostra só o perfil já escolhido dele (marcado \"atual\") e \"Nenhum\". Resultados de busca aparecem só logo depois de buscar, são só daquele cadastro e somem ao salvar. Antes, a última busca de um fornecedor aparecia nos outros.",
-  "data": "2026-12-16T13:51:31Z"
+  "versao": "0.15.0",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.15.0.zip",
+  "notas": "- Pedido de reserva (sem pagamento) com o canal **Cliente Ideal / CRM** ligado: o lead é enviado ao CRM **antes** de abrir o WhatsApp (até 6 s; se o CRM não responder, o cliente segue e o envio é tentado de novo depois).\n- O lead leva também, no primeiro nível do JSON: nome, telefone, e-mail, código do pedido, página, passeio, fornecedor, opção, data, adultos, crianças, UTM, gclid, gbraid, wbraid e fbclid. As Fontes de Captação do Cliente Ideal reconhecem nome/telefone/e-mail sem configurar nada.\n- Configuração › Reservas › WhatsApp: escolha abrir o WhatsApp **da agência** ou **do fornecedor do passeio** (sem fornecedor ou sem número, vale o da agência).\n- Conversão: além de `generate_lead`, o site envia o evento `Lead` ao dataLayer (GTM) e espera as tags dispararem (até 1,2 s) antes de ir para o WhatsApp ou o pagamento.",
+  "data": "2026-12-17T09:14:11Z"
 }
