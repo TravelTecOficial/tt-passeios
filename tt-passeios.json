@@ -1,6 +1,6 @@
 {
-  "versao": "0.15.8",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.15.8.zip",
-  "notas": "- Checkout do Asaas já abre com o nome, o e-mail e o celular que o cliente deu na reserva (não pede de novo).",
-  "data": "2026-12-17T12:24:02Z"
+  "versao": "0.16.0",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.16.0.zip",
+  "notas": "- Venda direta com **tela de pagamento no próprio site**: o formulário do passeio fica só com data, opção e pessoas e o botão **Reservar** (a vaga já fica segura). Na tela seguinte o cliente informa nome, e-mail, WhatsApp, CPF e hospedagem e escolhe:\n  - **Pix**: QR Code e copia e cola na própria tela, que confirma sozinha quando o Pix cai;\n  - **Cartão**: checkout do Asaas já preenchido (nome, e-mail, celular e CPF).\n- O lead vai ao CRM quando o cliente preenche a tela de pagamento. Sem endereço no site.\n- Reserva que não passou da tela de pagamento é cancelada no fim do prazo e a vaga volta.",
+  "data": "2026-12-17T12:34:20Z"
 }
