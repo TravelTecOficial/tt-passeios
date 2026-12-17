@@ -1,6 +1,6 @@
 {
-  "versao": "0.15.5",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.15.5.zip",
-  "notas": "- Agenda (Passeios › Agenda e Reservas › Calendário): seletor de fornecedor à vista no topo do calendário; troca na hora e mantém o mês.\n- Em todos os seletores de fornecedor, o padrão (a agência) vem primeiro, marcado \"(padrão)\", e inclui os passeios sem fornecedor.",
-  "data": "2026-12-17T09:41:47Z"
+  "versao": "0.15.6",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.15.6.zip",
+  "notas": "- Pedido sem pagamento: o WhatsApp abre em **outra aba** e o site fica, com a confirmação e o botão \"Abrir o WhatsApp\" (se o navegador bloquear a aba nova).\n- Diagnóstico ganhou o cartão **Cliente Ideal**: canal, ID da empresa, endereço, último envio (código e resposta do CRM) e o botão \"Reenviar o último pedido\". A lista de Reservas mostra se cada pedido foi aceito pelo Cliente Ideal.\n- Espera do CRM antes do WhatsApp: até 10 s.",
+  "data": "2026-12-17T09:53:15Z"
 }
