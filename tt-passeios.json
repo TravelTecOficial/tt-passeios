@@ -1,6 +1,6 @@
 {
-  "versao": "0.17.2",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.17.2.zip",
-  "notas": "- Tela de pagamento: não entra mais no cache do site (LiteSpeed e outros). O cache devolvia a tela vazia do início, por isso o Pix \"recarregava\" sem QR Code. Cada volta à tela usa um endereço novo.\n- O administrador logado vê, no rodapé da tela, a situação gravada da cobrança e o último erro do Asaas.",
-  "data": "2026-12-17T13:13:30Z"
+  "versao": "0.18.0",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.18.0.zip",
+  "notas": "- **Venda com sinal** por passeio: na aba Reservar, com \"Vende direto no site\" ligado, a chave \"Vender só com sinal\" e o percentual.\n- O cliente vê o total e, em destaque, que paga agora só o sinal (valor e saldo), no formulário e na tela de pagamento. O Asaas cobra só o sinal (Pix e cartão). A reserva confirma com o sinal pago.\n- Reserva, e-mails, lista de Reservas (\"sinal pago\" + saldo), agenda e aviso do fornecedor (\"Saldo a receber do cliente\") e CRM mostram sinal e saldo.\n- Na reserva, botão \"Marcar saldo como recebido\" (avisa as Integrações com o evento reserva.saldo_recebido).",
+  "data": "2026-12-17T14:13:08Z"
 }
