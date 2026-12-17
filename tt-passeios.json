@@ -1,6 +1,6 @@
 {
-  "versao": "0.16.2",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.16.2.zip",
-  "notas": "- Cartão: o checkout do Asaas abre sem os dados do cliente preenchidos. Com eles, o Asaas exige o endereço completo e recusava o pagamento.",
-  "data": "2026-12-17T12:51:43Z"
+  "versao": "0.16.3",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.16.3.zip",
+  "notas": "- Pagamento confirmado: o plugin busca no Asaas os dados que o cliente digitou (CPF, endereço, titular) e grava na reserva (bloco \"pagador\"). Aparecem no painel e no e-mail da agência e vão às Integrações junto com a confirmação. O e-mail do cliente não mostra CPF nem endereço.",
+  "data": "2026-12-17T12:56:53Z"
 }
