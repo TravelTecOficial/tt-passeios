@@ -1,6 +1,6 @@
 {
-  "versao": "0.17.1",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.17.1.zip",
-  "notas": "- Tela de pagamento: o endereço só aparece e só é obrigatório quando o cliente escolhe **Cartão** (o Asaas exige). No **Pix**, não pede endereço.",
-  "data": "2026-12-17T13:07:53Z"
+  "versao": "0.17.2",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.17.2.zip",
+  "notas": "- Tela de pagamento: não entra mais no cache do site (LiteSpeed e outros). O cache devolvia a tela vazia do início, por isso o Pix \"recarregava\" sem QR Code. Cada volta à tela usa um endereço novo.\n- O administrador logado vê, no rodapé da tela, a situação gravada da cobrança e o último erro do Asaas.",
+  "data": "2026-12-17T13:13:30Z"
 }
