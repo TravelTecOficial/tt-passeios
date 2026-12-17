@@ -1,6 +1,6 @@
 {
-  "versao": "0.16.0",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.16.0.zip",
-  "notas": "- Venda direta com **tela de pagamento no próprio site**: o formulário do passeio fica só com data, opção e pessoas e o botão **Reservar** (a vaga já fica segura). Na tela seguinte o cliente informa nome, e-mail, WhatsApp, CPF e hospedagem e escolhe:\n  - **Pix**: QR Code e copia e cola na própria tela, que confirma sozinha quando o Pix cai;\n  - **Cartão**: checkout do Asaas já preenchido (nome, e-mail, celular e CPF).\n- O lead vai ao CRM quando o cliente preenche a tela de pagamento. Sem endereço no site.\n- Reserva que não passou da tela de pagamento é cancelada no fim do prazo e a vaga volta.",
-  "data": "2026-12-17T12:34:20Z"
+  "versao": "0.16.1",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.16.1.zip",
+  "notas": "- Cartão: se o Asaas recusar os dados do cliente no checkout, abre o checkout sem eles (o cliente digita lá) em vez de dar erro.\n- Tela de pagamento: quando a cobrança não abre, o administrador logado vê o motivo exato do Asaas na própria tela.",
+  "data": "2026-12-17T12:47:08Z"
 }
