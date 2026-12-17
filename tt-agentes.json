@@ -1,6 +1,6 @@
 {
-  "versao": "0.3.1",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.3.1.zip",
-  "notas": "- Ficha do agente: depois de salvar, um aviso diz se ele já aparece no site, com o link da página dele e da lista, ou o que falta (Publicado, Aparece no site). Avisa também quando a lista fica em outro endereço por causa do Rede Marketplace ou quando a página de especialistas só mostra agentes \"Aparece na Rede\".",
-  "data": "2026-12-17T20:36:43Z"
+  "versao": "0.4.0",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.4.0.zip",
+  "notas": "- O agente edita a própria ficha por um link secreto (sem senha e sem login): /seja-um-especialista/?k=… Foto, textos, especialidades, tipos de viagem, destinos, idiomas, agência, contato, Cadastur e redes.\n- Ele não mexe em Cliente Ideal, \"Aparece no site\", \"Aparece na Rede\" nem no selo \"Cadastur verificado\". Se trocar o número do Cadastur, o selo sai até você conferir de novo. Cada alteração avisa o admin por e-mail.\n- Na aprovação de quem se cadastrou pelo site, o agente recebe por e-mail o aviso de que o perfil está no ar, com o link.\n- Ficha do agente: cartão \"Acesso do agente\" com o link, \"Enviar por e-mail\" e \"Trocar o link\" (o antigo para de funcionar).",
+  "data": "2026-12-17T20:42:50Z"
 }
