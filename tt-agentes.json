@@ -1,6 +1,6 @@
 {
-  "versao": "0.4.1",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.4.1.zip",
-  "notas": "- Edição pelo link igual à ficha do painel: agora também envia (ou tira) o logo da agência e o certificado do Cadastur. Trocar o certificado tira o selo \"Cadastur verificado\" até o admin conferir.",
-  "data": "2026-12-17T21:41:48Z"
+  "versao": "0.5.0",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.5.0.zip",
+  "notas": "- Formulário de cotação próprio (substitui o do Rede Marketplace): [tt_agentes_cotacao], página /cotacao-agentes/ e os atalhos antigos [rt_cotacao], [rt_especialistas] e [rt_especialistas_lista] continuam funcionando quando o Rede é desativado.\n- O pedido vai por e-mail direto ao agente escolhido. Se o agente tiver \"Usar o Cliente Ideal\" e o ID da empresa, o lead também é gravado no CI dele.\n- Pedido sem especialista escolhido vai para o e-mail de avisos.\n- Configuração › Cotação: nome da equipe e chave \"Aceitar pedido sem escolher especialista\".",
+  "data": "2026-12-17T21:59:49Z"
 }
