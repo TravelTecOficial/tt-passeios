@@ -1,6 +1,6 @@
 {
-  "versao": "0.15.7",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.15.7.zip",
-  "notas": "- Teste de pagamento agora é o **Asaas em sandbox** (checkout real, Pix e cartão, nada é cobrado). Saiu o \"Pagamento de teste\" simulado; quem usava passa para o Asaas (ou Nenhuma, se não houver chave). Reservas antigas feitas com ele continuam funcionando.\n- Aviso \"modo teste\" na Configuração e no formulário do passeio enquanto o Asaas estiver em Teste (sandbox).",
-  "data": "2026-12-17T11:55:36Z"
+  "versao": "0.15.8",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.15.8.zip",
+  "notas": "- Checkout do Asaas já abre com o nome, o e-mail e o celular que o cliente deu na reserva (não pede de novo).",
+  "data": "2026-12-17T12:24:02Z"
 }
