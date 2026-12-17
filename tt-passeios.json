@@ -1,6 +1,6 @@
 {
-  "versao": "0.15.3",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.15.3.zip",
-  "notas": "- WhatsApp do pedido: sai a escolha \"Abrir o WhatsApp de quem\". Abre sempre o WhatsApp de quem opera o passeio: o fornecedor dele ou, em \"Sem fornecedor\", a agência (número da aba Agência). Fornecedor sem número cai no da agência.\n- Configuração › Reservas avisa quantos passeios estão sem WhatsApp. No editor do passeio, o cartão Fornecedor avisa quando o fornecedor não tem WhatsApp, com link para cadastrar.",
-  "data": "2026-12-17T09:36:20Z"
+  "versao": "0.15.4",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.15.4.zip",
+  "notas": "- Fornecedor padrão: a própria agência vira um fornecedor como os outros (WhatsApp, e-mail, aviso por e-mail, Agenda, Copiar link, Mandar link, vitrine e Google), marcado \"padrão\" e primeiro da lista em Fornecedores. É criado sozinho com os dados que a agência já tinha.\n- Passeios sem fornecedor passam a ser do padrão (agenda, filtro de reservas, WhatsApp do pedido, avaliações). Nenhum passeio é alterado. No editor do passeio, o padrão já aparece escolhido.\n- O fornecedor padrão não pode ser excluído.",
+  "data": "2026-12-17T09:38:21Z"
 }
