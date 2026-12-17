@@ -1,6 +1,6 @@
 {
-  "versao": "0.2.4",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.2.4.zip",
-  "notas": "- Ficha do agente: aviso no cartão Contato quando falta o WhatsApp (sem ele o botão \"Falar no WhatsApp\" não aparece) ou quando o botão está desligado.",
-  "data": "2026-12-17T20:21:39Z"
+  "versao": "0.3.0",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.3.0.zip",
+  "notas": "- Autocadastro do agente: página /seja-um-especialista/ (ou shortcode [tt_agentes_cadastro]) com formulário. Obrigatórios: nome, agência, cidade/UF, WhatsApp, e-mail, Cadastur, foto e aceite de uso dos dados.\n- O cadastro entra como \"Aguardando aprovação\" (não aparece no site), com bolinha no menu e e-mail de aviso. Na ficha, um aviso explica como aprovar.\n- Proteções contra spam: campo escondido, tempo mínimo de preenchimento, limite de 3 envios por hora por endereço, e-mail repetido recusado, foto só JPG/PNG/WebP até 5 MB. A página nunca entra no cache.\n- Configuração › Cadastro de agentes: ligar/desligar e e-mail que recebe os avisos.",
+  "data": "2026-12-17T20:27:58Z"
 }
