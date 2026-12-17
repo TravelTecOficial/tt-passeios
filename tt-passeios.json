@@ -1,6 +1,6 @@
 {
-  "versao": "0.16.1",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.16.1.zip",
-  "notas": "- Cartão: se o Asaas recusar os dados do cliente no checkout, abre o checkout sem eles (o cliente digita lá) em vez de dar erro.\n- Tela de pagamento: quando a cobrança não abre, o administrador logado vê o motivo exato do Asaas na própria tela.",
-  "data": "2026-12-17T12:47:08Z"
+  "versao": "0.16.2",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.16.2.zip",
+  "notas": "- Cartão: o checkout do Asaas abre sem os dados do cliente preenchidos. Com eles, o Asaas exige o endereço completo e recusava o pagamento.",
+  "data": "2026-12-17T12:51:43Z"
 }
