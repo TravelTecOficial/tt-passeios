@@ -1,0 +1,6 @@
+{
+  "versao": "0.1.0",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.1.0.zip",
+  "notas": "- Primeira versão: cadastro do agente de viagens (ficha única do site e da Rede Turística), em tela própria no padrão Travel Tec.\n- Ficha: nome, foto, frase do perfil, texto do cartão, apresentação, anos de experiência, viajantes atendidos, idiomas, tipos de viagem, destinos, especialidades, agência (nome, cidade, desde, logo, endereço, horário), Cadastur (número, validade, certificado, selo), site e redes, perfil do Google.\n- Privados (nunca aparecem no site): responsável, WhatsApp, e-mail, \"Usar o Cliente Ideal\" + ID da empresa (company_id). O envio de pedidos entra numa próxima versão.\n- Chaves \"Aparece no site\" e \"Aparece na Rede\" e ordem na lista.\n- Lista pública /especialistas/ com busca por nome/agência e filtros de destino e tipo de viagem; shortcode [tt_agentes_lista].\n- Página própria de cada agente (/especialistas/nome/), no mesmo visual do perfil da Rede Turística.\n- Se o Rede Marketplace estiver ativo no mesmo site, a lista deste plugin usa /agentes-de-viagens/ para não conflitar.\n- Atualização automática nativa (Painel › Atualizações), sem licença.",
+  "data": "2026-12-17T18:49:20Z"
+}
