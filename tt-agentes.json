@@ -1,6 +1,6 @@
 {
-  "versao": "0.2.3",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.2.3.zip",
-  "notas": "- Página do agente mais larga: Sobre e Especialidades lado a lado (com a cotação ao lado), Avaliações e \"Onde atende\" na largura toda, com o mapa ao lado do endereço. No celular continua em uma coluna.\n- Avaliações do Google em carrossel, igual ao do Passeios (setas, arrastar, avança sozinho).\n- Botão \"Falar no WhatsApp\" na página do agente e no cartão da lista, com mensagem pronta citando o agente. Usa o WhatsApp da ficha; dá para desligar em Contato › \"Botão de WhatsApp no site\".",
-  "data": "2026-12-17T20:18:27Z"
+  "versao": "0.2.4",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.2.4.zip",
+  "notas": "- Ficha do agente: aviso no cartão Contato quando falta o WhatsApp (sem ele o botão \"Falar no WhatsApp\" não aparece) ou quando o botão está desligado.",
+  "data": "2026-12-17T20:21:39Z"
 }
