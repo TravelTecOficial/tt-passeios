@@ -1,6 +1,6 @@
 {
-  "versao": "0.15.2",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.15.2.zip",
-  "notas": "- Passeios independente: o **ID da empresa no Cliente Ideal** é um campo próprio em Configuração › Reservas › Cliente Ideal / CRM, salvo pelo Passeios. O ID do Configurador só vem preenchido no campo quando ele está vazio.",
-  "data": "2026-12-17T09:31:19Z"
+  "versao": "0.15.3",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.15.3.zip",
+  "notas": "- WhatsApp do pedido: sai a escolha \"Abrir o WhatsApp de quem\". Abre sempre o WhatsApp de quem opera o passeio: o fornecedor dele ou, em \"Sem fornecedor\", a agência (número da aba Agência). Fornecedor sem número cai no da agência.\n- Configuração › Reservas avisa quantos passeios estão sem WhatsApp. No editor do passeio, o cartão Fornecedor avisa quando o fornecedor não tem WhatsApp, com link para cadastrar.",
+  "data": "2026-12-17T09:36:20Z"
 }
