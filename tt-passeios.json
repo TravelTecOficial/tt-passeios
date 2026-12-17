@@ -1,6 +1,6 @@
 {
-  "versao": "0.17.0",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.17.0.zip",
-  "notas": "- Tela de pagamento do site coleta **todos os dados**: nome, e-mail, WhatsApp, CPF e endereço completo (o CEP preenche rua, bairro, cidade e UF sozinho, pelo ViaCEP).\n- Cartão: o checkout do Asaas já abre com todos os dados preenchidos (o Asaas exige o endereço completo para aceitar). Pix segue com o QR Code na tela do site.\n- CPF e endereço ficam na reserva e vão ao CRM: no Cliente Ideal, na mensagem do lead e em campos próprios (cpf, cep, endereco, numero, bairro, cidade, uf); nas Integrações, no bloco contato.",
-  "data": "2026-12-17T12:58:46Z"
+  "versao": "0.17.1",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.17.1.zip",
+  "notas": "- Tela de pagamento: o endereço só aparece e só é obrigatório quando o cliente escolhe **Cartão** (o Asaas exige). No **Pix**, não pede endereço.",
+  "data": "2026-12-17T13:07:53Z"
 }
