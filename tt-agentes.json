@@ -1,6 +1,6 @@
 {
-  "versao": "0.2.2",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.2.2.zip",
-  "notas": "- Ficha do agente: um campo só para o Google. O campo \"Perfil no Google\" saiu de \"Site e redes\"; o link que estava lá aparece pronto na busca do cartão \"Perfil no Google\".\n- Colar o link do Google Maps (inclusive o curto maps.app.goo.gl) ou o Place ID e clicar em Buscar já liga o perfil ao agente, sem precisar marcar e salvar.\n- O ícone do Google na página do agente usa o link do perfil ligado.",
-  "data": "2026-12-17T19:24:23Z"
+  "versao": "0.2.3",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.2.3.zip",
+  "notas": "- Página do agente mais larga: Sobre e Especialidades lado a lado (com a cotação ao lado), Avaliações e \"Onde atende\" na largura toda, com o mapa ao lado do endereço. No celular continua em uma coluna.\n- Avaliações do Google em carrossel, igual ao do Passeios (setas, arrastar, avança sozinho).\n- Botão \"Falar no WhatsApp\" na página do agente e no cartão da lista, com mensagem pronta citando o agente. Usa o WhatsApp da ficha; dá para desligar em Contato › \"Botão de WhatsApp no site\".",
+  "data": "2026-12-17T20:18:27Z"
 }
