@@ -1,6 +1,6 @@
 {
-  "versao": "0.15.4",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.15.4.zip",
-  "notas": "- Fornecedor padrão: a própria agência vira um fornecedor como os outros (WhatsApp, e-mail, aviso por e-mail, Agenda, Copiar link, Mandar link, vitrine e Google), marcado \"padrão\" e primeiro da lista em Fornecedores. É criado sozinho com os dados que a agência já tinha.\n- Passeios sem fornecedor passam a ser do padrão (agenda, filtro de reservas, WhatsApp do pedido, avaliações). Nenhum passeio é alterado. No editor do passeio, o padrão já aparece escolhido.\n- O fornecedor padrão não pode ser excluído.",
-  "data": "2026-12-17T09:38:21Z"
+  "versao": "0.15.5",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.15.5.zip",
+  "notas": "- Agenda (Passeios › Agenda e Reservas › Calendário): seletor de fornecedor à vista no topo do calendário; troca na hora e mantém o mês.\n- Em todos os seletores de fornecedor, o padrão (a agência) vem primeiro, marcado \"(padrão)\", e inclui os passeios sem fornecedor.",
+  "data": "2026-12-17T09:41:47Z"
 }
