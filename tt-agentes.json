@@ -1,6 +1,6 @@
 {
-  "versao": "0.2.0",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.2.0.zip",
-  "notas": "- Perfil do Google do agente: na ficha (cartão \"Perfil no Google\"), busque pelo nome e cidade, link do Google Maps ou Place ID, marque o perfil e salve.\n- Página do agente: nota e total do Google no topo e no cartão da lista, seção \"Avaliações\" com até 5 comentários (por padrão só os de 4 e 5 estrelas), mapa do local e botões \"Como chegar\" e \"Abrir no Google Maps\".\n- A página nunca consulta o Google: os dados ficam gravados e são atualizados uma vez por dia (ou no botão \"Atualizar agora\").\n- Configuração › Google: chave da Travel Tec (usa a do Passeios ou da Hospedagem se já estiver no site), \"Salvar e testar a chave\", ligar/desligar avaliações e \"só 4 e 5 estrelas\".",
-  "data": "2026-12-17T19:12:13Z"
+  "versao": "0.2.1",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.2.1.zip",
+  "notas": "- Configuração › Google: \"Salvar e testar a chave\" agora mostra o resultado dentro do próprio cartão (a página volta para ele), dizendo qual chave foi testada e o motivo exato do erro (chave de mapa restrita a sites, Places API (New) desligada, API não liberada na chave, faturamento).\n- O formulário não trava mais por causa do campo \"Endereço da página de cotação\".",
+  "data": "2026-12-17T19:19:56Z"
 }
