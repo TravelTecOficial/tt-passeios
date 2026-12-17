@@ -1,6 +1,6 @@
 {
-  "versao": "0.15.1",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.15.1.zip",
-  "notas": "- Cliente Ideal pelo mesmo caminho da cotação do Configurador: com **Cliente Ideal / CRM** ligado, o pedido vai ao recebe-forms com o ID da empresa do Configurador (Dados da agência), página, UTM, gclid/gbraid, passeio e fornecedor. Site sem o Configurador: campo \"ID da empresa no Cliente Ideal\" no mesmo cartão. Sem pagamento, o envio acontece antes de abrir o WhatsApp; falhou, tenta de novo em 5 min.",
-  "data": "2026-12-17T09:24:04Z"
+  "versao": "0.15.2",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.15.2.zip",
+  "notas": "- Passeios independente: o **ID da empresa no Cliente Ideal** é um campo próprio em Configuração › Reservas › Cliente Ideal / CRM, salvo pelo Passeios. O ID do Configurador só vem preenchido no campo quando ele está vazio.",
+  "data": "2026-12-17T09:31:19Z"
 }
