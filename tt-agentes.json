@@ -1,6 +1,6 @@
 {
-  "versao": "0.4.0",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.4.0.zip",
-  "notas": "- O agente edita a própria ficha por um link secreto (sem senha e sem login): /seja-um-especialista/?k=… Foto, textos, especialidades, tipos de viagem, destinos, idiomas, agência, contato, Cadastur e redes.\n- Ele não mexe em Cliente Ideal, \"Aparece no site\", \"Aparece na Rede\" nem no selo \"Cadastur verificado\". Se trocar o número do Cadastur, o selo sai até você conferir de novo. Cada alteração avisa o admin por e-mail.\n- Na aprovação de quem se cadastrou pelo site, o agente recebe por e-mail o aviso de que o perfil está no ar, com o link.\n- Ficha do agente: cartão \"Acesso do agente\" com o link, \"Enviar por e-mail\" e \"Trocar o link\" (o antigo para de funcionar).",
-  "data": "2026-12-17T20:42:50Z"
+  "versao": "0.4.1",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.4.1.zip",
+  "notas": "- Edição pelo link igual à ficha do painel: agora também envia (ou tira) o logo da agência e o certificado do Cadastur. Trocar o certificado tira o selo \"Cadastur verificado\" até o admin conferir.",
+  "data": "2026-12-17T21:41:48Z"
 }
