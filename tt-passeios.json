@@ -1,6 +1,6 @@
 {
-  "versao": "0.19.0",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.19.0.zip",
-  "notas": "- Fornecedores viram agentes do plugin Travel Tec - Agentes de Viagens (cadastro único). O menu Passeios › Fornecedores agora é Passeios › Agentes.\n- Sem o Agentes de Viagens instalado, aparece o botão \"Instalar Agentes de Viagens\", que instala e ativa com um clique (sem zip). Até lá, tudo continua como antes.\n- Com o Agentes ativo, a migração é automática: cada fornecedor vira agente com o mesmo cadastro, os mesmos passeios e o mesmo link de agenda. Os agentes migrados ficam ocultos no site e na Rede.\n- O ID do Cliente Ideal de Configuração › Reservas é copiado para o agente padrão (a agência).\n- Nome, contato, logo, texto, redes e perfil do Google ficam na ficha do agente. Em Passeios › Agentes continuam os passeios, a agenda, os avisos por e-mail e o link da agenda.\n- Passeios › Diagnóstico: cartão \"Agentes de Viagens\" com a situação da migração e o botão para desfazer.",
-  "data": "2026-12-18T17:58:58Z"
+  "versao": "0.20.0",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.20.0.zip",
+  "notas": "- Sai o menu Passeios › Agentes. O agente é cadastrado e editado só em Agentes de Viagens; o passeio escolhe o agente no campo \"Agente\".\n- Na ficha do agente, o cartão \"Passeios\" tem os passeios dele, o botão \"Reservas deste agente\", o link da agenda (copiar, abrir, mandar no WhatsApp, trocar), os avisos por e-mail e as observações internas.\n- Lead no Cliente Ideal: o pedido vai para o CI do agente do passeio (chave \"Usar o Cliente Ideal\" e ID na ficha). Se o agente não usa o CI, vai para o do agente padrão (a agência).\n- Configuração › Reservas mostra o ID do agente padrão, com o link para editar na ficha. Diagnóstico mostra para onde vai o pedido.\n- Endereços antigos de Passeios › Agentes levam para a ficha do agente. Migração e \"Desfazer\" (Diagnóstico) continuam.",
+  "data": "2026-12-18T19:59:51Z"
 }
