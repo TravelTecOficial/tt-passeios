@@ -1,6 +1,6 @@
 {
-  "versao": "0.6.0",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.6.0.zip",
-  "notas": "- Agentes de Viagens passa a ser o cadastro único também dos operadores de passeio: o Travel Tec - Passeios (0.19.0) usa os agentes no lugar dos fornecedores.\n- Ficha do agente: cartão \"Passeios\" (com o Passeios ativo) mostra os passeios do agente e leva à agenda dele.",
-  "data": "2026-12-18T17:58:55Z"
+  "versao": "0.6.1",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.6.1.zip",
+  "notas": "- Ficha do agente: o cartão \"Passeios\" agora tem a agenda do agente (link, copiar, mandar no WhatsApp, trocar o link), os avisos por e-mail e as observações internas. Tudo do agente fica na ficha; o Passeios não tem mais tela própria de agentes.",
+  "data": "2026-12-18T19:59:26Z"
 }
