@@ -1,6 +1,6 @@
 {
-  "versao": "0.5.0",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.5.0.zip",
-  "notas": "- Formulário de cotação próprio (substitui o do Rede Marketplace): [tt_agentes_cotacao], página /cotacao-agentes/ e os atalhos antigos [rt_cotacao], [rt_especialistas] e [rt_especialistas_lista] continuam funcionando quando o Rede é desativado.\n- O pedido vai por e-mail direto ao agente escolhido. Se o agente tiver \"Usar o Cliente Ideal\" e o ID da empresa, o lead também é gravado no CI dele.\n- Pedido sem especialista escolhido vai para o e-mail de avisos.\n- Configuração › Cotação: nome da equipe e chave \"Aceitar pedido sem escolher especialista\".",
-  "data": "2026-12-17T21:59:49Z"
+  "versao": "0.5.1",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.5.1.zip",
+  "notas": "- Horário de atendimento por dia da semana (início e fim) + observação, na ficha do painel, no autocadastro (já vem seg a sex, 9h às 18h) e na edição pelo link.\n- Página do agente mostra o horário ao lado da cotação e em \"Onde atende\", com o aviso \"Atendendo agora\" ou \"Fora do horário\" (no fuso do site, funciona com cache).\n- Texto antigo de horário é mantido como observação.",
+  "data": "2026-12-18T09:05:52Z"
 }
