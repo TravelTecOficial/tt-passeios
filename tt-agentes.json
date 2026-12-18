@@ -1,6 +1,6 @@
 {
-  "versao": "0.5.1",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.5.1.zip",
-  "notas": "- Horário de atendimento por dia da semana (início e fim) + observação, na ficha do painel, no autocadastro (já vem seg a sex, 9h às 18h) e na edição pelo link.\n- Página do agente mostra o horário ao lado da cotação e em \"Onde atende\", com o aviso \"Atendendo agora\" ou \"Fora do horário\" (no fuso do site, funciona com cache).\n- Texto antigo de horário é mantido como observação.",
-  "data": "2026-12-18T09:05:52Z"
+  "versao": "0.5.2",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.5.2.zip",
+  "notas": "- Página \"Seja um especialista\" refeita: chamada com benefícios, \"Como funciona\" (cadastro, conferência do Cadastur, perfil no ar) e selo Cadastur.\n- O autocadastro agora tem os mesmos campos da edição pelo link: texto do cartão, especialidades com frase, viajantes atendidos, logo da agência, endereço, validade e certificado do Cadastur, TikTok, YouTube e LinkedIn.\n- Seção própria do Cadastur no formulário, com o selo e a explicação da verificação.",
+  "data": "2026-12-18T16:50:34Z"
 }
