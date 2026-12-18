@@ -1,6 +1,6 @@
 {
-  "versao": "0.18.1",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.18.1.zip",
-  "notas": "- Venda direta em modo teste (Asaas sandbox): o fornecedor não recebe mais o e-mail de reserva confirmada/cancelada das reservas de teste.",
-  "data": "2026-12-17T17:19:27Z"
+  "versao": "0.19.0",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.19.0.zip",
+  "notas": "- Fornecedores viram agentes do plugin Travel Tec - Agentes de Viagens (cadastro único). O menu Passeios › Fornecedores agora é Passeios › Agentes.\n- Sem o Agentes de Viagens instalado, aparece o botão \"Instalar Agentes de Viagens\", que instala e ativa com um clique (sem zip). Até lá, tudo continua como antes.\n- Com o Agentes ativo, a migração é automática: cada fornecedor vira agente com o mesmo cadastro, os mesmos passeios e o mesmo link de agenda. Os agentes migrados ficam ocultos no site e na Rede.\n- O ID do Cliente Ideal de Configuração › Reservas é copiado para o agente padrão (a agência).\n- Nome, contato, logo, texto, redes e perfil do Google ficam na ficha do agente. Em Passeios › Agentes continuam os passeios, a agenda, os avisos por e-mail e o link da agenda.\n- Passeios › Diagnóstico: cartão \"Agentes de Viagens\" com a situação da migração e o botão para desfazer.",
+  "data": "2026-12-18T17:58:58Z"
 }
