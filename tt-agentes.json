@@ -1,6 +1,6 @@
 {
-  "versao": "0.5.2",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.5.2.zip",
-  "notas": "- Página \"Seja um especialista\" refeita: chamada com benefícios, \"Como funciona\" (cadastro, conferência do Cadastur, perfil no ar) e selo Cadastur.\n- O autocadastro agora tem os mesmos campos da edição pelo link: texto do cartão, especialidades com frase, viajantes atendidos, logo da agência, endereço, validade e certificado do Cadastur, TikTok, YouTube e LinkedIn.\n- Seção própria do Cadastur no formulário, com o selo e a explicação da verificação.",
-  "data": "2026-12-18T16:50:34Z"
+  "versao": "0.6.0",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.6.0.zip",
+  "notas": "- Agentes de Viagens passa a ser o cadastro único também dos operadores de passeio: o Travel Tec - Passeios (0.19.0) usa os agentes no lugar dos fornecedores.\n- Ficha do agente: cartão \"Passeios\" (com o Passeios ativo) mostra os passeios do agente e leva à agenda dele.",
+  "data": "2026-12-18T17:58:55Z"
 }
