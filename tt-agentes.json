@@ -1,6 +1,6 @@
 {
-  "versao": "0.6.3",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.6.3.zip",
-  "notas": "- Perfil no Google: o link do Google Maps agora liga o perfil EXATO do link (pelo número do perfil). Antes, o link ligava sozinho o primeiro perfil de nome parecido (ex.: \"Viagem & Mergulho\" no lugar de \"Mergulhando na Viagem\"). Vale também para o link enviado no autocadastro.\n- Busca: marca o primeiro perfil achado (não o atual), para trocar é só clicar em Salvar.",
-  "data": "2026-12-23T14:10:58Z"
+  "versao": "0.6.4",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.6.4.zip",
+  "notas": "- Perfil no Google: a busca agora acha perfis sem endereço público (\"atende na região\"), que o Google escondia da busca. Link do Google com ftid também vale.\n- Quando o perfil do link não vem, o aviso ensina a colar o Place ID (ChIJ...).",
+  "data": "2026-12-23T14:14:06Z"
 }
