@@ -1,6 +1,6 @@
 {
-  "versao": "0.6.2",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.6.2.zip",
-  "notas": "- Perfil no Google: quando o Google não tem avaliações no perfil marcado, o cartão explica e mostra como trocar para o perfil certo (link do Google Maps na busca).",
-  "data": "2026-12-23T14:07:06Z"
+  "versao": "0.6.3",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.6.3.zip",
+  "notas": "- Perfil no Google: o link do Google Maps agora liga o perfil EXATO do link (pelo número do perfil). Antes, o link ligava sozinho o primeiro perfil de nome parecido (ex.: \"Viagem & Mergulho\" no lugar de \"Mergulhando na Viagem\"). Vale também para o link enviado no autocadastro.\n- Busca: marca o primeiro perfil achado (não o atual), para trocar é só clicar em Salvar.",
+  "data": "2026-12-23T14:10:58Z"
 }
