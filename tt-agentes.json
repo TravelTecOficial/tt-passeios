@@ -1,6 +1,6 @@
 {
-  "versao": "0.6.1",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.6.1.zip",
-  "notas": "- Ficha do agente: o cartão \"Passeios\" agora tem a agenda do agente (link, copiar, mandar no WhatsApp, trocar o link), os avisos por e-mail e as observações internas. Tudo do agente fica na ficha; o Passeios não tem mais tela própria de agentes.",
-  "data": "2026-12-18T19:59:26Z"
+  "versao": "0.6.2",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.6.2.zip",
+  "notas": "- Perfil no Google: quando o Google não tem avaliações no perfil marcado, o cartão explica e mostra como trocar para o perfil certo (link do Google Maps na busca).",
+  "data": "2026-12-23T14:07:06Z"
 }
