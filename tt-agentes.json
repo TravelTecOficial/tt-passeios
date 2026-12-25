@@ -1,6 +1,6 @@
 {
-  "versao": "0.6.4",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.6.4.zip",
-  "notas": "- Perfil no Google: a busca agora acha perfis sem endereço público (\"atende na região\"), que o Google escondia da busca. Link do Google com ftid também vale.\n- Quando o perfil do link não vem, o aviso ensina a colar o Place ID (ChIJ...).",
-  "data": "2026-12-23T14:14:06Z"
+  "versao": "0.6.5",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.6.5.zip",
+  "notas": "- Carrossel \"Conheça nossos especialistas\": nova ordem. Primeiro quem tem Cadastur conferido; depois quem tem mais avaliações no Google; quem não tem avaliações vem por último. Empate: ordem do painel e nome.",
+  "data": "2026-12-25T17:14:00Z"
 }
