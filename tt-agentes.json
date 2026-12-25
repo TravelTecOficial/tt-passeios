@@ -1,6 +1,6 @@
 {
-  "versao": "0.6.5",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.6.5.zip",
-  "notas": "- Carrossel \"Conheça nossos especialistas\": nova ordem. Primeiro quem tem Cadastur conferido; depois quem tem mais avaliações no Google; quem não tem avaliações vem por último. Empate: ordem do painel e nome.",
-  "data": "2026-12-25T17:14:00Z"
+  "versao": "0.6.6",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-agentes-0.6.6.zip",
+  "notas": "- Lista de especialistas (/especialistas/): mesma ordem do carrossel (Cadastur conferido, depois mais avaliações no Google, sem avaliações por último).",
+  "data": "2026-12-25T17:15:39Z"
 }
