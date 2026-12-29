@@ -1,6 +1,6 @@
 {
-  "versao": "0.20.0",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.20.0.zip",
-  "notas": "- Sai o menu Passeios › Agentes. O agente é cadastrado e editado só em Agentes de Viagens; o passeio escolhe o agente no campo \"Agente\".\n- Na ficha do agente, o cartão \"Passeios\" tem os passeios dele, o botão \"Reservas deste agente\", o link da agenda (copiar, abrir, mandar no WhatsApp, trocar), os avisos por e-mail e as observações internas.\n- Lead no Cliente Ideal: o pedido vai para o CI do agente do passeio (chave \"Usar o Cliente Ideal\" e ID na ficha). Se o agente não usa o CI, vai para o do agente padrão (a agência).\n- Configuração › Reservas mostra o ID do agente padrão, com o link para editar na ficha. Diagnóstico mostra para onde vai o pedido.\n- Endereços antigos de Passeios › Agentes levam para a ficha do agente. Migração e \"Desfazer\" (Diagnóstico) continuam.",
-  "data": "2026-12-18T19:59:51Z"
+  "versao": "0.20.1",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-passeios/main/versoes/tt-passeios-0.20.1.zip",
+  "notas": "- Origem da visita (UTMs, gclid...) com o Travel Tec - Cookies e Privacidade ativo: espera o aceite de \"Marketing\" e, quando a pessoa aceita na página de entrada, grava na hora. Antes a cotação chegava sem a campanha. Sem o plugin de cookies, nada muda.",
+  "data": "2026-12-29T19:17:00Z"
 }
